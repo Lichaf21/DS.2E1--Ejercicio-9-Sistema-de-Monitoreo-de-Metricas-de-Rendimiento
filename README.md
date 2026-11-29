@@ -8,4 +8,5 @@
 * **Concurrencia sin Bloqueos Globales:** Se utilizan clases concurrentes del paquete `java.util.concurrent` (`ConcurrentHashMap`, `LongAdder`, `AtomicLong`) que permiten a múltiples hilos registrar métricas en paralelo sin usar bloques `synchronized` restrictivos.
 * **Control de Capacidad y Protección de Memoria (** **CAPACIDAD = 32** **):** Implementa un mecanismo que limita la cantidad de claves únicas en el mapa. Si se excede el límite configurado, las métricas adicionales se agrupan en un acumulador común (`"OTRAS_METRICAS"`), previniendo el desbordamiento de memoria ante un número indeterminado de nombres de operaciones.
 
-* ![Uploading captura.png…]()
+  <img width="1280" height="17936" alt="captura" src="https://github.com/user-attachments/assets/5b8787cf-f674-4f14-a06e-a502ec63b58f" />
+
